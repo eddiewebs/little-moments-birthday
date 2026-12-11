@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#100b23" />
+  <meta name="description" content="A little birthday magic, made just for you." />
+  <title>A Little Birthday Magic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="sparkle-field" id="sparkleField" aria-hidden="true"></div>
+
+  <main class="experience">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Birthday magic home"><span class="brand-mark">✦</span> little moments<span class="brand-dot">.</span></a>
+      <span class="top-note"><span class="live-dot"></span> MADE WITH A LITTLE EXTRA LOVE</span>
+    </header>
+
+    <section class="screen welcome-screen active" id="welcomeScreen" aria-labelledby="welcomeTitle">
+      <div class="welcome-copy">
+        <p class="eyebrow"><span>✦</span> A LITTLE SURPRISE FOR NOREEN <span>✦</span></p>
+        <h1 id="welcomeTitle">Today, we celebrate<br /><em>Noreen.</em></h1>
+        <p class="intro">A little page full of love, happy memories, and the biggest birthday wish for one very special girl.</p>
+        <button class="primary-button" id="openButton" type="button">Open your surprise <span aria-hidden="true">↗</span></button>
+        <p class="tiny-note">A tiny surprise. A very big wish.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <span class="orbit-star star-one">✦</span><span class="orbit-star star-two">✧</span>
+        <div class="cake-wrap">
+          <div class="cake-glow"></div>
+          <div class="candle candle-left"><i></i></div><div class="candle candle-mid"><i></i></div><div class="candle candle-right"><i></i></div>
+          <div class="cake-top"></div><div class="cake-layer layer-top"><span class="icing-drip drip-a"></span><span class="icing-drip drip-b"></span><span class="icing-drip drip-c"></span></div>
+          <div class="cake-layer layer-bottom"><span class="icing-drip drip-d"></span><span class="icing-drip drip-e"></span><span class="icing-drip drip-f"></span></div>
+          <div class="cake-plate"></div>
+        </div>
+        <div class="floating-note note-left">a little more<br /><strong>magic for you</strong> <span>♡</span></div>
+        <div class="floating-note note-right"><span>✷</span> keep being<br /><strong>wonderful</strong></div>
+      </div>
+      <div class="scroll-hint"><span></span> YOUR MOMENT STARTS HERE</div>
+    </section>
+
+    <section class="screen wish-screen" id="wishScreen" aria-labelledby="wishTitle" hidden>
+      <button class="back-button" id="backButton" type="button"><span aria-hidden="true">←</span> Back</button>
+      <div class="wish-layout">
+        <div class="wish-content">
+          <p class="eyebrow"><span>✦</span> TODAY IS ALL ABOUT YOU <span>✦</span></p>
+          <p class="date-label" id="dateLabel"></p>
+          <h2 id="wishTitle">Happy birthday,<br /><em class="recipient-name">Noreen.</em></h2>
+          <div class="wish-rule"><span>✧</span></div>
+          <p class="wish-message" id="wishMessage"></p>
+          <p class="signature">The world is sweeter with you in it, <strong class="sender-name">someone who adores you</strong> <span>♡</span></p>
+          <div class="wish-actions">
+            <button class="primary-button save-button" id="saveButton" type="button"><span aria-hidden="true">♡</span> Download your card</button>
+            <button class="secondary-button" id="shareButton" type="button"><span aria-hidden="true">↗</span> Share the love</button>
+          </div>
+          <p class="action-status" id="actionStatus" role="status" aria-live="polite"></p>
+        </div>
+
+        <aside class="memory-card" id="memoryCard" aria-label="Birthday card preview">
+          <div class="card-shine"></div>
+          <div class="card-topline"><span>THREE LITTLE MOMENTS</span><span>♡</span></div>
+          <div class="photo-collage" aria-label="Noreen’s birthday photos">
+            <img class="photo-main" src="assets/noreen-1.svg" alt="A favorite photo of Noreen" />
+            <div class="photo-pair">
+              <img src="assets/noreen-2.svg" alt="Another lovely moment with Noreen" />
+              <img src="assets/noreen-3.svg" alt="One more lovely moment with Noreen" />
+            </div>
+          </div>
+          <div class="card-copy"><p class="card-kicker">THE WORLD GOT LUCKIER</p><h3>Because it has<br /><em>you in it.</em></h3><p class="card-to">A little love note for <strong class="recipient-name">Noreen</strong> ♡</p></div>
+          <div class="card-footer"><span>MADE WITH LOVE</span><span class="footer-heart">♥</span><span>JUST FOR NOREEN</span></div>
+        </aside>
+      </div>
+      <button class="edit-toggle" id="editToggle" type="button">Make it personal <span>＋</span></button>
+      <form class="personalize-panel" id="personalizePanel" hidden>
+        <label>Your name for her<input id="recipientInput" type="text" maxlength="28" placeholder="Her name" /></label>
+        <label>Signed with love from<input id="senderInput" type="text" maxlength="28" placeholder="Your name" /></label>
+        <label class="message-field">Your birthday message<textarea id="messageInput" rows="3" maxlength="280" placeholder="Write something lovely…"></textarea></label>
+        <button class="secondary-button apply-button" type="submit">Update the wish <span>↗</span></button>
+      </form>
+      <p class="saved-note" id="savedNote"></p>
+    </section>
+    <footer class="site-footer">A small reminder: This is Eddie telling you that you make the world a brighter place <span>✦</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
