@@ -4,7 +4,7 @@ const defaultWish = {
   sender: "someone who adores you",
   message: "Happy birthday to the sweetest girl, Noreen! May your day be sprinkled with giggles, your favorite treats, the warmest hugs, and all the love your beautiful heart can hold. Keep shining, keep dreaming, and never forget how wonderfully loved you are. Today is your little reminder that the world is brighter with you in it. ♡"
 };
-const photoPaths = ["assets/noreen-1.svg", "assets/noreen-2.svg", "assets/noreen-3.svg"];
+const photoPaths = ["./assets/noreen-1.svg", "./assets/noreen-2.svg", "./assets/noreen-3.svg"];
 const welcomeScreen = document.getElementById("welcomeScreen");
 const wishScreen = document.getElementById("wishScreen");
 const status = document.getElementById("actionStatus");
